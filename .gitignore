@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+*.secret
+
+# Private docs — do not share
+Startup_KPI_Dashboard_Copilot_Prompt_Version2.md
+**/code_explainer.md
+
+# Database
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+dist/
+build/
+
+# OS
+*.log
+.DS_Store
+Thumbs.db

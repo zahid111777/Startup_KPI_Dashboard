@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.*
+.env.local
+.env.production
+*.key
+*.pem
+*.secret
+
+# Database
+*.db
+startup_kpi.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+dist/
+build/
+
+# OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Private docs — do not share
+code_explainer.md
